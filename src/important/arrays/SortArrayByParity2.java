@@ -1,0 +1,25 @@
+package important.arrays;
+
+public class SortArrayByParity2 {
+
+    public static int[] sortArrayByParityII(int[] nums) {
+        int []result=new int[nums.length];
+        int odd=1;
+        int even=0;
+        for(int i=0;i<nums.length;i++){
+            if(nums[i]%2==0){
+                result[even]=nums[i];
+                even+=2;
+            }
+            else{
+                result[odd]=nums[i];
+                odd+=2;
+            }
+        }
+        return result;
+    }
+
+    public static void main(String[] args) {
+        sortArrayByParityII(new int[]{4,2,5,7});
+    }
+}
